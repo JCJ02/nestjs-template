@@ -6,8 +6,8 @@ async function bootstrap() {
   const app = await NestFactory.create(AppModule);
 
   const config = new DocumentBuilder()
-    .setTitle('NestJS API Template')
-    .setDescription('NestJS API Template')
+    .setTitle('NestJS + TypeORM API Template')
+    .setDescription('NestJS + TypeORM API Template')
     .setVersion('1.0')
     .build();
   const documentFactory = () => SwaggerModule.createDocument(app, config);
